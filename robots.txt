@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://maxus00labs.pl/sitemap.xml
