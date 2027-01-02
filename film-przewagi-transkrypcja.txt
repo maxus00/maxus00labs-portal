@@ -1,0 +1,55 @@
+Nasz projekt powstał z potrzeby tworzenia prostych narzędzi, które ułatwiają pielęgnowanie pasji. Gotowanie, gitara i rowery. Chcemy, abyś miał więcej czasu na to, co naprawdę lubisz.
+
+Dzięki współpracy z dowolnym asystentem AI, pierwsze, najbardziej czasochłonne kroki możesz wykonać znacznie łatwiej i szybciej. Uzupełnij dane swoich rowerów lub gitar albo przygotuj przepis z pomocą asystenta. Program nie przesyła danych do niego automatycznie.
+
+Pierwszą kartotekę wygodniej przygotować na komputerze. Na telefonie lub tablecie korzystaj z programu na co dzień.
+
+W programie Moje Rowery możesz szybciej uzupełnić specyfikację swojego roweru i jego części.
+
+Wybierz Więcej narzędzi.
+
+Następnie Moje AI.
+
+Przejdź do wczytania specyfikacji. Odczyt lokalnego pliku bez AI jest osobną funkcją.
+
+W programie Moja Gitara pomoc AI ułatwi Ci uzupełnienie specyfikacji własnego instrumentu.
+
+Otwórz panele.
+
+Wybierz Moje AI.
+
+A następnie przejdź do specyfikacji instrumentu. Otworzy się istniejący formularz w Moje instrumenty.
+
+W programie Moja Kuchnia możesz szybciej dodać ulubiony przepis z pomocą asystenta AI.
+
+Otwórz Moje AI.
+
+Wybierz opcję dodania przepisu z asystenta.
+
+Sprawdź podgląd. Jeżeli rezygnujesz, wybierz Anuluj.
+
+Po pierwsze, skopiuj gotowe polecenie z aplikacji.
+
+Po drugie, wklej je do wybranego asystenta.
+
+Po trzecie, wczytaj odpowiedź asystenta i sprawdź podgląd przed zapisem.
+
+Porównaj propozycję ze źródłem. Nie podawaj numerów seryjnych, faktur, danych osobowych, prywatnych notatek ani nagrań.
+
+Wykorzystaj sprawnie i sprytnie nasze programy. Oto trzy przykłady, kiedy będą szczególnie pomocne.
+
+Oprócz samodzielnego czytania przepisów możesz włączyć lektora, który odczyta kolejne kroki. Jeśli Twoje urządzenie obsługuje sterowanie głosem, możesz powiedzieć stop albo dalej.
+
+Nie musisz wówczas dotykać ekranu brudnymi rękami. Możesz użyć telefonu albo tabletu, który zajmie niewiele miejsca na kuchennym blacie.
+
+W sklepie rowerowym sprzedawca pyta o model części, jej rozmiar albo numer ramy? Dane, które zapisałeś w Moich Rowerach, masz pod ręką w telefonie. Łatwiej dobrać właściwą część.
+
+Chcesz poćwiczyć na gitarze? Nastrój ją za pomocą tunera, ustaw tempo metronomu i powtarzaj własne nagranie w pętli. Do podstawowych ćwiczeń nie musisz kupować osobnego stroika, metronomu ani urządzenia do zapętlania. Wystarczy zgodne urządzenie z mikrofonem.
+
+Po zalogowaniu i włączeniu synchronizacji przenoszą się tylko obsługiwane dane. Prywatne pliki nie synchronizują się automatycznie. W teście używaj fikcyjnych danych.
+
+Zachęcamy do utworzenia własnego katalogu maxus00labs, na przykład na Dysku Google lub w iCloud. Przechowuj specyfikacje, przepisy i dokumenty w uporządkowanych folderach. Dzięki chmurze łatwiej odnajdziesz je na różnych urządzeniach.
+
+Pracujemy nad tym, aby za Twoją zgodą programy mogły tworzyć właściwe podkatalogi i proponować miejsce zapisu lub odczytu. W przyszłości chcemy też ułatwić wymianę wybranych danych między aplikacjami w ramach Twojego konta.
+
+Pamiętaj: to Twój prywatny katalog. Nie udostępniasz jego zawartości twórcom aplikacji. Ty decydujesz, gdzie zapisujesz i które pliki udostępniasz.
